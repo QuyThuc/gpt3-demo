@@ -1,0 +1,2 @@
+model,params_M,train_loss_last,val_loss,perplexity,baseline_ppl,ppl_improvement_pct,train_minutes,gpu_peak_gb
+GPT-2 Small,124.4,3.1903,3.521,33.8194,44.0294,23.1891,12.2683,2.447

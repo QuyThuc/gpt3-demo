@@ -1,0 +1,6 @@
+,zero-shot,one-shot,few-shot
+PTB ppl,20.5,,
+LAMBADA acc,76.2,72.5,86.4
+LAMBADA ppl,3.0,3.35,1.92
+StoryCloze acc,83.2,84.7,87.7
+HellaSwag acc,78.9,78.1,79.3

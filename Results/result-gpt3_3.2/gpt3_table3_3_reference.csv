@@ -1,0 +1,7 @@
+,NaturalQS,WebQS,TriviaQA
+GPT-3 175B zero-shot,14.6,14.4,64.3
+GPT-3 175B one-shot,23.0,25.3,68.0
+GPT-3 175B few-shot,29.9,41.5,71.2
+"RAG (fine-tuned, open-domain)",44.5,45.5,68.0
+"T5-11B+SSM (fine-tuned, closed-book)",36.6,44.7,60.5
+"T5-11B (fine-tuned, closed-book)",34.5,37.4,50.1

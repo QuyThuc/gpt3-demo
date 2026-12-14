@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "ptb": "ptb-text-only/ptb_text_only",
+    "lambada": "EleutherAI/lambada_openai",
+    "hellaswag": "Rowan/hellaswag"
+  },
+  "skipped": {
+    "storycloze": "kh\u00f4ng t\u1ea3i \u0111\u01b0\u1ee3c dataset"
+  },
+  "n_samples": 1000,
+  "k_few": {
+    "lambada": 8,
+    "hellaswag": 10,
+    "storycloze": 10
+  }
+}

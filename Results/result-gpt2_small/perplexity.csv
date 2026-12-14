@@ -1,0 +1,2 @@
+model,val_loss,perplexity,baseline_ppl
+GPT-2 Small,3.521,33.8194,44.0294

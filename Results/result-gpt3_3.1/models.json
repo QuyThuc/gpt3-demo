@@ -1,0 +1,14 @@
+[
+  {
+    "label": "gpt2-small-finetuned",
+    "src": "/kaggle/input/datasets/quythuclehoang/gpt2-small",
+    "size": "small",
+    "variant": "finetuned"
+  },
+  {
+    "label": "gpt2-medium-finetuned",
+    "src": "/kaggle/input/datasets/quythuclehoang/gpt2-medium",
+    "size": "medium",
+    "variant": "finetuned"
+  }
+]
