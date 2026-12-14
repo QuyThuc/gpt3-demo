@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "common_crawl": {
+      "dataset": "HuggingFaceFW/fineweb",
+      "note": "Common Crawl đã lọc (FineWeb/C4, thay thế)",
+      "tokens": 100000,
+      "n_docs": 150
+    },
+    "webtext2": {
+      "dataset": "Skylion007/openwebtext",
+      "note": "OpenWebText (thay thế WebText2)",
+      "tokens": 100000,
+      "n_docs": 116
+    },
+    "books1": {
+      "dataset": "bookcorpus/bookcorpus",
+      "note": "BookCorpus (thay thế Books1)",
+      "tokens": 100000,
+      "n_docs": 391
+    },
+    "books2": {
+      "dataset": "manu/project_gutenberg",
+      "note": "Project Gutenberg (thay thế Books2)",
+      "tokens": 100000,
+      "n_docs": 53
+    },
+    "wikipedia": {
+      "dataset": "wikimedia/wikipedia",
+      "note": "Wikipedia tiếng Anh",
+      "tokens": 100000,
+      "n_docs": 66
+    }
+  },
+  "train_blocks": 3503,
+  "val_blocks": 408,
+  "sha256_train": "6daa23e749de7320e9820e668def6c8cd428340bb83b4f869d98ef530e894899"
+}
